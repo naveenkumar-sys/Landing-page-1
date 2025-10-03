@@ -732,7 +732,7 @@ Footer{
  footer .mail-box{
     position: absolute;
     left: 26%;
-    top: 62%;
+    top: 65%;
     z-index: 4;
  }
 .footer-top .footer-ellipse{
@@ -800,6 +800,7 @@ html ,body{
     padding: 0px;
     overflow-x: hidden;
 }
+/* Media query*/
 /* ------ Laptop 1200px and below ------ */
 @media (max-width: 1200px) {
   .wrapper {
