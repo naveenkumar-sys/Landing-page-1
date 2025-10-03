@@ -6,7 +6,7 @@ It is designed to practice and showcase front-end web development concepts with 
 ---
 
 ## ✨ Features
-- 📱 Responsive layout (desktop, tablet, mobile)
+- 📱 Responsive layout (desktop, tablet)
 - 🎨 Clean and modern design
 - ⚡ Lightweight and easy to customize
 - 🌍 Cross-browser compatibility
